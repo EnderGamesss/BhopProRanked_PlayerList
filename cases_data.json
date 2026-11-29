@@ -25867,11 +25867,17 @@
     },
     "8727663227": {
       "name": "gassi",
-      "coins": 500,
+      "coins": 300,
       "luck": 1,
       "boosts": [],
       "inventory": [],
       "history": [
+        {
+          "kind": "coins",
+          "amount": 100,
+          "caseType": "glove",
+          "at": "2026-11-29T09:07:48.334Z"
+        },
         {
           "kind": "coins",
           "amount": 200,
@@ -25908,7 +25914,7 @@
       ],
       "dailyQuests": {
         "open_15_cases": {
-          "progress": 3,
+          "progress": 4,
           "claimed": false
         },
         "skin_m9_desert": {
@@ -25920,10 +25926,10 @@
           "claimed": false
         }
       },
-      "lastCaseAt": 1795943259582,
+      "lastCaseAt": 1795943267991,
       "lastBoosterAt": 0,
-      "totalEarned": 400,
-      "totalOpened": 3,
+      "totalEarned": 500,
+      "totalOpened": 4,
       "unknownUntil": 0,
       "memoryGame": null,
       "achievements": []
