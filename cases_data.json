@@ -25976,11 +25976,18 @@
     },
     "8956865323": {
       "name": "skuffity | орих",
-      "coins": 23500,
+      "coins": 23400,
       "luck": 1,
       "boosts": [],
       "inventory": [],
-      "history": [],
+      "history": [
+        {
+          "kind": "coins",
+          "amount": 200,
+          "caseType": "knife",
+          "at": "2026-12-03T19:12:49.304Z"
+        }
+      ],
       "boosterInventory": [],
       "activeBooster": null,
       "hotStreak": {
@@ -25989,14 +25996,31 @@
       },
       "lastBonus": 1796325076051,
       "dailyStreak": 1,
-      "dailyQuestDate": "",
-      "dailyQuestVersion": 0,
-      "dailyQuestIds": [],
-      "dailyQuests": {},
-      "lastCaseAt": 0,
+      "dailyQuestDate": "2026-12-03",
+      "dailyQuestVersion": 2,
+      "dailyQuestIds": [
+        "open_15_cases",
+        "skin_thumb_fairy",
+        "skin_camo_spinner"
+      ],
+      "dailyQuests": {
+        "open_15_cases": {
+          "progress": 1,
+          "claimed": false
+        },
+        "skin_thumb_fairy": {
+          "progress": 0,
+          "claimed": false
+        },
+        "skin_camo_spinner": {
+          "progress": 0,
+          "claimed": false
+        }
+      },
+      "lastCaseAt": 1796325168848,
       "lastBoosterAt": 0,
-      "totalEarned": 22500,
-      "totalOpened": 0,
+      "totalEarned": 22700,
+      "totalOpened": 1,
       "unknownUntil": 0,
       "memoryGame": {
         "board": [
