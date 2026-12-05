@@ -26269,6 +26269,12 @@
       "inventory": [],
       "history": [
         {
+          "kind": "booster",
+          "boosterId": "night_drop",
+          "caseType": "booster",
+          "at": "2026-12-05T06:35:00.182Z"
+        },
+        {
           "kind": "skin",
           "file": "butforest.png",
           "chance": 0.9,
@@ -26292,15 +26298,11 @@
           "amount": 500,
           "caseType": "knife",
           "at": "2026-12-05T06:34:07.876Z"
-        },
-        {
-          "kind": "coins",
-          "amount": 500,
-          "caseType": "knife",
-          "at": "2026-12-05T06:34:01.282Z"
         }
       ],
-      "boosterInventory": [],
+      "boosterInventory": [
+        "night_drop"
+      ],
       "activeBooster": null,
       "hotStreak": {
         "count": 0,
@@ -26330,9 +26332,9 @@
         }
       },
       "lastCaseAt": 1796452468747,
-      "lastBoosterAt": 0,
+      "lastBoosterAt": 1796452499787,
       "totalEarned": 4150,
-      "totalOpened": 5,
+      "totalOpened": 6,
       "unknownUntil": 0,
       "memoryGame": null,
       "achievements": [],
