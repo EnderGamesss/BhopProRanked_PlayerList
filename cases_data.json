@@ -26263,11 +26263,23 @@
     },
     "8468947319": {
       "name": "Vano100",
-      "coins": 1950,
+      "coins": 1650,
       "luck": 1,
       "boosts": [],
-      "inventory": [],
+      "inventory": [
+        {
+          "file": "butforest.png",
+          "type": "knife"
+        }
+      ],
       "history": [
+        {
+          "kind": "skin",
+          "file": "butforest.png",
+          "chance": 0.9,
+          "caseType": "knife",
+          "at": "2026-12-05T06:34:29.243Z"
+        },
         {
           "kind": "coins",
           "amount": 150,
@@ -26310,7 +26322,7 @@
       ],
       "dailyQuests": {
         "open_15_cases": {
-          "progress": 4,
+          "progress": 5,
           "claimed": false
         },
         "skin_m9_desert": {
@@ -26322,10 +26334,10 @@
           "claimed": false
         }
       },
-      "lastCaseAt": 1796452461957,
+      "lastCaseAt": 1796452468747,
       "lastBoosterAt": 0,
       "totalEarned": 2150,
-      "totalOpened": 4,
+      "totalOpened": 5,
       "unknownUntil": 0,
       "memoryGame": null,
       "achievements": [],
