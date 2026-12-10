@@ -6293,7 +6293,7 @@
     },
     "7891569993": {
       "name": "delowww",
-      "coins": 85600,
+      "coins": 85550,
       "luck": 1,
       "boosts": [],
       "inventory": [
@@ -6348,6 +6348,12 @@
       ],
       "history": [
         {
+          "kind": "coins",
+          "amount": 250,
+          "caseType": "spinner",
+          "at": "2026-12-10T19:56:24.417Z"
+        },
+        {
           "kind": "booster",
           "boosterId": "lucky_hour",
           "caseType": "booster",
@@ -6370,19 +6376,13 @@
           "amount": 250,
           "caseType": "spinner",
           "at": "2026-08-13T16:31:58.212Z"
-        },
-        {
-          "kind": "coins",
-          "amount": 150,
-          "caseType": "spinner",
-          "at": "2026-08-13T16:30:41.494Z"
         }
       ],
       "lastBonus": 0,
-      "lastCaseAt": 1796932528401,
+      "lastCaseAt": 1796932583667,
       "lastBoosterAt": 1796932542767,
-      "totalEarned": 115500,
-      "totalOpened": 24,
+      "totalEarned": 115750,
+      "totalOpened": 25,
       "boosterInventory": [
         "lucky_hour"
       ],
@@ -6401,7 +6401,7 @@
       ],
       "dailyQuests": {
         "open_5_cases": {
-          "progress": 2,
+          "progress": 3,
           "claimed": false
         },
         "skin_m9_desert": {
