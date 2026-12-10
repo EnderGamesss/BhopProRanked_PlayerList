@@ -6348,6 +6348,12 @@
       ],
       "history": [
         {
+          "kind": "booster",
+          "boosterId": "lucky_hour",
+          "caseType": "booster",
+          "at": "2026-12-10T19:55:43.391Z"
+        },
+        {
           "kind": "coins",
           "amount": 150,
           "caseType": "glove",
@@ -6370,20 +6376,16 @@
           "amount": 150,
           "caseType": "spinner",
           "at": "2026-08-13T16:30:41.494Z"
-        },
-        {
-          "kind": "coins",
-          "amount": 150,
-          "caseType": "spinner",
-          "at": "2026-08-10T22:49:42.878Z"
         }
       ],
       "lastBonus": 0,
       "lastCaseAt": 1796932528401,
-      "lastBoosterAt": 0,
+      "lastBoosterAt": 1796932542767,
       "totalEarned": 115500,
-      "totalOpened": 23,
-      "boosterInventory": [],
+      "totalOpened": 24,
+      "boosterInventory": [
+        "lucky_hour"
+      ],
       "activeBooster": null,
       "hotStreak": {
         "count": 0,
