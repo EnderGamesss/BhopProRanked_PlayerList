@@ -26609,7 +26609,12 @@
       "coins": 3500,
       "luck": 1,
       "boosts": [],
-      "inventory": [],
+      "inventory": [
+        {
+          "file": "prettyspinner.png",
+          "type": "spinner"
+        }
+      ],
       "history": [
         {
           "kind": "skin",
@@ -26867,6 +26872,7 @@
         "matched": [
           false,
           false,
+          true,
           false,
           false,
           false,
@@ -26880,8 +26886,7 @@
           false,
           false,
           false,
-          false,
-          false,
+          true,
           false,
           false,
           false,
