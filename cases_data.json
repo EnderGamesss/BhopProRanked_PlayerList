@@ -26612,6 +26612,12 @@
       "inventory": [],
       "history": [
         {
+          "kind": "booster",
+          "boosterId": "lucky_hour",
+          "caseType": "booster",
+          "at": "2026-12-14T16:53:01.025Z"
+        },
+        {
           "kind": "skin",
           "file": "thumb-Military.png",
           "chance": 8,
@@ -26625,7 +26631,9 @@
           "at": "2026-12-14T16:48:37.231Z"
         }
       ],
-      "boosterInventory": [],
+      "boosterInventory": [
+        "lucky_hour"
+      ],
       "activeBooster": null,
       "hotStreak": {
         "count": 0,
@@ -26655,9 +26663,9 @@
         }
       },
       "lastCaseAt": 1797266924605,
-      "lastBoosterAt": 0,
+      "lastBoosterAt": 1797267180429,
       "totalEarned": 83100,
-      "totalOpened": 2,
+      "totalOpened": 3,
       "unknownUntil": 0,
       "memoryGame": {
         "board": [
