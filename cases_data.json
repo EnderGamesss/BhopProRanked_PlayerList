@@ -26606,11 +26606,23 @@
     },
     "5908137360": {
       "name": "NN",
-      "coins": 800,
+      "coins": 500,
       "luck": 1,
       "boosts": [],
-      "inventory": [],
+      "inventory": [
+        {
+          "file": "thumb-Military.png",
+          "type": "glove"
+        }
+      ],
       "history": [
+        {
+          "kind": "skin",
+          "file": "thumb-Military.png",
+          "chance": 8,
+          "caseType": "glove",
+          "at": "2026-12-14T16:48:45.215Z"
+        },
         {
           "kind": "coins",
           "amount": 100,
@@ -26635,7 +26647,7 @@
       ],
       "dailyQuests": {
         "open_50_cases": {
-          "progress": 1,
+          "progress": 2,
           "claimed": false
         },
         "skin_m9_sapphire": {
@@ -26647,10 +26659,10 @@
           "claimed": false
         }
       },
-      "lastCaseAt": 1797266916636,
+      "lastCaseAt": 1797266924605,
       "lastBoosterAt": 0,
       "totalEarned": 100,
-      "totalOpened": 1,
+      "totalOpened": 2,
       "unknownUntil": 0,
       "memoryGame": null,
       "achievements": [],
