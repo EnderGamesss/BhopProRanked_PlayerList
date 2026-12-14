@@ -26606,11 +26606,17 @@
     },
     "5908137360": {
       "name": "NN",
-      "coins": 85100,
+      "coins": 84900,
       "luck": 1,
       "boosts": [],
       "inventory": [],
       "history": [
+        {
+          "kind": "coins",
+          "amount": 100,
+          "caseType": "spinner",
+          "at": "2026-12-14T16:55:59.817Z"
+        },
         {
           "kind": "coins",
           "amount": 750,
@@ -26634,12 +26640,6 @@
           "amount": 150,
           "caseType": "knife",
           "at": "2026-12-14T16:55:04.454Z"
-        },
-        {
-          "kind": "coins",
-          "amount": 100,
-          "caseType": "knife",
-          "at": "2026-12-14T16:54:57.559Z"
         }
       ],
       "boosterInventory": [
@@ -26661,7 +26661,7 @@
       ],
       "dailyQuests": {
         "open_50_cases": {
-          "progress": 21,
+          "progress": 22,
           "claimed": false
         },
         "skin_m9_sapphire": {
@@ -26673,10 +26673,10 @@
           "claimed": false
         }
       },
-      "lastCaseAt": 1797267352721,
+      "lastCaseAt": 1797267359444,
       "lastBoosterAt": 1797267180429,
-      "totalEarned": 90400,
-      "totalOpened": 22,
+      "totalEarned": 90500,
+      "totalOpened": 23,
       "unknownUntil": 0,
       "memoryGame": {
         "board": [
