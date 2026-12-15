@@ -24950,11 +24950,23 @@
     },
     "8455552615": {
       "name": "🪶🚷JΔyFeather🚷╶⃝⃤>ω<",
-      "coins": 122600,
+      "coins": 122300,
       "luck": 1,
       "boosts": [],
-      "inventory": [],
+      "inventory": [
+        {
+          "file": "m9tiger.png",
+          "type": "knife"
+        }
+      ],
       "history": [
+        {
+          "kind": "skin",
+          "file": "m9tiger.png",
+          "chance": 0.05,
+          "caseType": "knife",
+          "at": "2026-12-15T08:20:35.674Z"
+        },
         {
           "kind": "coins",
           "amount": 100,
@@ -24978,12 +24990,6 @@
           "amount": 100,
           "caseType": "knife",
           "at": "2026-12-15T08:20:10.758Z"
-        },
-        {
-          "kind": "coins",
-          "amount": 150,
-          "caseType": "knife",
-          "at": "2026-12-15T08:20:00.945Z"
         }
       ],
       "boosterInventory": [
@@ -25005,7 +25011,7 @@
       ],
       "dailyQuests": {
         "open_100_cases": {
-          "progress": 5,
+          "progress": 6,
           "claimed": false
         },
         "skin_m9_desert": {
@@ -25017,10 +25023,10 @@
           "claimed": false
         }
       },
-      "lastCaseAt": 1797322830303,
+      "lastCaseAt": 1797322835415,
       "lastBoosterAt": 1797322766478,
       "totalEarned": 23100,
-      "totalOpened": 6,
+      "totalOpened": 7,
       "unknownUntil": 0,
       "memoryGame": null,
       "achievements": [],
