@@ -2560,7 +2560,7 @@
     },
     "7887063317": {
       "name": "𝐛𝟏𝟎𝐱𝐱𝐱𝟏𝟎",
-      "coins": 3822900,
+      "coins": 3822600,
       "luck": 1.25,
       "boosts": [
         {
@@ -2573,9 +2573,20 @@
           "file": "M9Galactic.jpg",
           "type": "knife",
           "locked": true
+        },
+        {
+          "file": "camospinner.png",
+          "type": "spinner"
         }
       ],
       "history": [
+        {
+          "kind": "skin",
+          "file": "camospinner.png",
+          "chance": 2.5,
+          "caseType": "spinner",
+          "at": "2026-12-19T18:05:41.800Z"
+        },
         {
           "kind": "coins",
           "amount": 200,
@@ -2599,20 +2610,14 @@
           "boosterId": "hot_streak",
           "caseType": "booster",
           "at": "2026-12-19T18:04:26.276Z"
-        },
-        {
-          "kind": "coins",
-          "amount": 150,
-          "caseType": "knife",
-          "at": "2026-12-19T17:54:00.171Z"
         }
       ],
       "lastBonus": 1797702549374,
       "username": "b10xxx10",
-      "lastCaseAt": 1797703530032,
+      "lastCaseAt": 1797703541274,
       "lastBoosterAt": 1797703465461,
       "totalEarned": 3518200,
-      "totalOpened": 500,
+      "totalOpened": 501,
       "unknownUntil": 0,
       "memoryGame": {
         "board": [
@@ -2877,11 +2882,11 @@
       ],
       "dailyQuests": {
         "open_100_cases": {
-          "progress": 20,
+          "progress": 21,
           "claimed": false
         },
         "skin_camo_spinner": {
-          "progress": 0,
+          "progress": 1,
           "claimed": false
         },
         "skin_m9_sapphire": {
