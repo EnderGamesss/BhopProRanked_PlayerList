@@ -2560,7 +2560,7 @@
     },
     "7887063317": {
       "name": "𝐛𝟏𝟎𝐱𝐱𝐱𝟏𝟎",
-      "coins": 3895250,
+      "coins": 3894950,
       "luck": 1.25,
       "boosts": [
         {
@@ -2589,9 +2589,20 @@
         {
           "file": "arrowspinner.png",
           "type": "spinner"
+        },
+        {
+          "file": "ironaquaspinner.png",
+          "type": "spinner"
         }
       ],
       "history": [
+        {
+          "kind": "skin",
+          "file": "ironaquaspinner.png",
+          "chance": 1,
+          "caseType": "spinner",
+          "at": "2026-12-19T18:09:54.470Z"
+        },
         {
           "kind": "skin",
           "file": "arrowspinner.png",
@@ -2616,20 +2627,14 @@
           "amount": 100,
           "caseType": "spinner",
           "at": "2026-12-19T18:09:29.847Z"
-        },
-        {
-          "kind": "coins",
-          "amount": 500,
-          "caseType": "spinner",
-          "at": "2026-12-19T18:09:25.059Z"
         }
       ],
       "lastBonus": 1797702549374,
       "username": "b10xxx10",
-      "lastCaseAt": 1797703786972,
+      "lastCaseAt": 1797703794185,
       "lastBoosterAt": 1797703465461,
       "totalEarned": 3600150,
-      "totalOpened": 532,
+      "totalOpened": 533,
       "unknownUntil": 0,
       "memoryGame": {
         "board": [
@@ -2894,7 +2899,7 @@
       ],
       "dailyQuests": {
         "open_100_cases": {
-          "progress": 52,
+          "progress": 53,
           "claimed": false
         },
         "skin_camo_spinner": {
