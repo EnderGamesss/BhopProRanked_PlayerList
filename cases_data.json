@@ -2856,10 +2856,13 @@
         "drop_galactic"
       ],
       "equippedCharm": "lucky_charm",
-      "boosterInventory": [
-        "night_drop"
-      ],
-      "activeBooster": null,
+      "boosterInventory": [],
+      "activeBooster": {
+        "id": "night_drop",
+        "until": 1797706167786,
+        "multiplier": 1.35,
+        "targetType": null
+      },
       "hotStreak": {
         "count": 0,
         "lastOpen": 0
