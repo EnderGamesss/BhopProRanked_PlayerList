@@ -2560,7 +2560,7 @@
     },
     "7887063317": {
       "name": "𝐛𝟏𝟎𝐱𝐱𝐱𝟏𝟎",
-      "coins": 3499850,
+      "coins": 3499550,
       "luck": 1.25,
       "boosts": [
         {
@@ -2573,9 +2573,20 @@
           "file": "M9Galactic.jpg",
           "type": "knife",
           "locked": true
+        },
+        {
+          "file": "butdesert.png",
+          "type": "knife"
         }
       ],
       "history": [
+        {
+          "kind": "skin",
+          "file": "butdesert.png",
+          "chance": 0.9,
+          "caseType": "knife",
+          "at": "2026-12-19T17:50:39.491Z"
+        },
         {
           "kind": "coins",
           "amount": 250,
@@ -2600,20 +2611,14 @@
           "chance": 0.08,
           "caseType": "knife",
           "at": "2026-09-24T07:21:33.195Z"
-        },
-        {
-          "kind": "coins",
-          "amount": 250,
-          "caseType": "knife",
-          "at": "2026-09-24T07:21:26.099Z"
         }
       ],
       "lastBonus": 1797702549374,
       "username": "b10xxx10",
-      "lastCaseAt": 1797702632614,
+      "lastCaseAt": 1797702639068,
       "lastBoosterAt": 1790161090468,
       "totalEarned": 3190050,
-      "totalOpened": 482,
+      "totalOpened": 483,
       "unknownUntil": 0,
       "memoryGame": {
         "board": [
@@ -2877,7 +2882,7 @@
       ],
       "dailyQuests": {
         "open_100_cases": {
-          "progress": 3,
+          "progress": 4,
           "claimed": false
         },
         "skin_camo_spinner": {
