@@ -2577,6 +2577,12 @@
       ],
       "history": [
         {
+          "kind": "booster",
+          "boosterId": "hot_streak",
+          "caseType": "booster",
+          "at": "2026-12-19T18:04:26.276Z"
+        },
+        {
           "kind": "coins",
           "amount": 150,
           "caseType": "knife",
@@ -2599,20 +2605,14 @@
           "amount": 200,
           "caseType": "knife",
           "at": "2026-12-19T17:52:30.934Z"
-        },
-        {
-          "kind": "coins",
-          "amount": 100,
-          "caseType": "knife",
-          "at": "2026-12-19T17:51:43.273Z"
         }
       ],
       "lastBonus": 1797702549374,
       "username": "b10xxx10",
       "lastCaseAt": 1797702839338,
-      "lastBoosterAt": 1790161090468,
+      "lastBoosterAt": 1797703465461,
       "totalEarned": 3517700,
-      "totalOpened": 496,
+      "totalOpened": 497,
       "unknownUntil": 0,
       "memoryGame": {
         "board": [
@@ -2853,7 +2853,9 @@
         "drop_galactic"
       ],
       "equippedCharm": "lucky_charm",
-      "boosterInventory": [],
+      "boosterInventory": [
+        "hot_streak"
+      ],
       "activeBooster": {
         "id": "night_drop",
         "until": 1797706167786,
