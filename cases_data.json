@@ -16102,7 +16102,7 @@
     },
     "6571461280": {
       "name": "།།།།vaociien།།།།",
-      "coins": 449200,
+      "coins": 448900,
       "luck": 1,
       "boosts": [],
       "inventory": [
@@ -16149,9 +16149,20 @@
         {
           "file": "thumb-Military.png",
           "type": "glove"
+        },
+        {
+          "file": "m9desert.png",
+          "type": "knife"
         }
       ],
       "history": [
+        {
+          "kind": "skin",
+          "file": "m9desert.png",
+          "chance": 0.9,
+          "caseType": "knife",
+          "at": "2026-12-25T07:32:56.931Z"
+        },
         {
           "kind": "coins",
           "amount": 500,
@@ -16175,19 +16186,13 @@
           "amount": 200,
           "caseType": "knife",
           "at": "2026-12-25T07:32:30.119Z"
-        },
-        {
-          "kind": "coins",
-          "amount": 150,
-          "caseType": "knife",
-          "at": "2026-12-25T07:32:22.342Z"
         }
       ],
       "lastBonus": 1798182685898,
-      "lastCaseAt": 1798183969017,
+      "lastCaseAt": 1798183976712,
       "lastBoosterAt": 1798182221792,
       "totalEarned": 489000,
-      "totalOpened": 138,
+      "totalOpened": 139,
       "unknownUntil": 0,
       "memoryGame": {
         "board": [
