@@ -25308,11 +25308,23 @@
     },
     "8663597361": {
       "name": "NeНормалды",
-      "coins": 1177650,
+      "coins": 1177350,
       "luck": 1,
       "boosts": [],
-      "inventory": [],
+      "inventory": [
+        {
+          "file": "camospinner.png",
+          "type": "spinner"
+        }
+      ],
       "history": [
+        {
+          "kind": "skin",
+          "file": "camospinner.png",
+          "chance": 2.5,
+          "caseType": "spinner",
+          "at": "2026-12-25T09:53:57.430Z"
+        },
         {
           "kind": "coins",
           "amount": 150,
@@ -25336,12 +25348,6 @@
           "amount": 100,
           "caseType": "spinner",
           "at": "2026-11-25T11:06:41.311Z"
-        },
-        {
-          "kind": "coins",
-          "amount": 500,
-          "caseType": "spinner",
-          "at": "2026-11-25T11:06:36.266Z"
         }
       ],
       "boosterInventory": [
@@ -25369,7 +25375,7 @@
       ],
       "dailyQuests": {
         "open_5_cases": {
-          "progress": 2,
+          "progress": 3,
           "claimed": false
         },
         "skin_butterfly": {
@@ -25381,10 +25387,10 @@
           "claimed": false
         }
       },
-      "lastCaseAt": 1798192430916,
+      "lastCaseAt": 1798192436834,
       "lastBoosterAt": 1795465975072,
       "totalEarned": 1209650,
-      "totalOpened": 113,
+      "totalOpened": 114,
       "unknownUntil": 0,
       "memoryGame": {
         "board": [
