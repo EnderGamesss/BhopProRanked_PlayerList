@@ -16102,7 +16102,7 @@
     },
     "6571461280": {
       "name": "།།།།vaociien།།།།",
-      "coins": 90000,
+      "coins": 89700,
       "luck": 1,
       "boosts": [],
       "inventory": [
@@ -16113,9 +16113,20 @@
         {
           "file": "m9saphire.png",
           "type": "knife"
+        },
+        {
+          "file": "thumb-Swat.png",
+          "type": "glove"
         }
       ],
       "history": [
+        {
+          "kind": "skin",
+          "file": "thumb-Swat.png",
+          "chance": 7,
+          "caseType": "glove",
+          "at": "2026-12-25T07:04:09.123Z"
+        },
         {
           "kind": "coins",
           "amount": 100,
@@ -16139,19 +16150,13 @@
           "amount": 750,
           "caseType": "spinner",
           "at": "2026-09-02T01:00:18.878Z"
-        },
-        {
-          "kind": "coins",
-          "amount": 100,
-          "caseType": "knife",
-          "at": "2026-09-02T00:57:56.805Z"
         }
       ],
       "lastBonus": 0,
-      "lastCaseAt": 1798182242784,
+      "lastCaseAt": 1798182248532,
       "lastBoosterAt": 1798182221792,
       "totalEarned": 93200,
-      "totalOpened": 16,
+      "totalOpened": 17,
       "unknownUntil": 0,
       "memoryGame": {
         "board": [
@@ -16398,7 +16403,7 @@
       ],
       "dailyQuests": {
         "open_5_cases": {
-          "progress": 1,
+          "progress": 2,
           "claimed": false
         },
         "skin_camo_spinner": {
