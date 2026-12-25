@@ -16102,11 +16102,23 @@
     },
     "6571461280": {
       "name": "།།།།vaociien།།།།",
-      "coins": 454800,
+      "coins": 454500,
       "luck": 1,
       "boosts": [],
-      "inventory": [],
+      "inventory": [
+        {
+          "file": "thumb-Swat.png",
+          "type": "glove"
+        }
+      ],
       "history": [
+        {
+          "kind": "skin",
+          "file": "thumb-Swat.png",
+          "chance": 7,
+          "caseType": "glove",
+          "at": "2026-12-25T07:26:46.459Z"
+        },
         {
           "kind": "skin",
           "file": "thumb-North.png",
@@ -16132,19 +16144,13 @@
           "chance": 7.5,
           "caseType": "glove",
           "at": "2026-12-25T07:25:57.074Z"
-        },
-        {
-          "kind": "coins",
-          "amount": 100,
-          "caseType": "glove",
-          "at": "2026-12-25T07:25:51.182Z"
         }
       ],
       "lastBonus": 1798182685898,
-      "lastCaseAt": 1798183574008,
+      "lastCaseAt": 1798183606096,
       "lastBoosterAt": 1798182221792,
       "totalEarned": 481700,
-      "totalOpened": 95,
+      "totalOpened": 96,
       "unknownUntil": 0,
       "memoryGame": {
         "board": [
