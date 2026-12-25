@@ -16102,7 +16102,7 @@
     },
     "6571461280": {
       "name": "།།།།vaociien།།།།",
-      "coins": 90200,
+      "coins": 90000,
       "luck": 1,
       "boosts": [],
       "inventory": [
@@ -16116,6 +16116,12 @@
         }
       ],
       "history": [
+        {
+          "kind": "coins",
+          "amount": 100,
+          "caseType": "glove",
+          "at": "2026-12-25T07:04:03.279Z"
+        },
         {
           "kind": "booster",
           "boosterId": "lucky_hour",
@@ -16139,19 +16145,13 @@
           "amount": 100,
           "caseType": "knife",
           "at": "2026-09-02T00:57:56.805Z"
-        },
-        {
-          "kind": "coins",
-          "amount": 150,
-          "caseType": "knife",
-          "at": "2026-09-02T00:57:50.506Z"
         }
       ],
       "lastBonus": 0,
-      "lastCaseAt": 1788310826035,
+      "lastCaseAt": 1798182242784,
       "lastBoosterAt": 1798182221792,
-      "totalEarned": 93100,
-      "totalOpened": 15,
+      "totalEarned": 93200,
+      "totalOpened": 16,
       "unknownUntil": 0,
       "memoryGame": {
         "board": [
@@ -16398,7 +16398,7 @@
       ],
       "dailyQuests": {
         "open_5_cases": {
-          "progress": 0,
+          "progress": 1,
           "claimed": false
         },
         "skin_camo_spinner": {
