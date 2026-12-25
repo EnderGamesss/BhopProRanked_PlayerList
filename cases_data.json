@@ -9990,7 +9990,7 @@
     },
     "5897985265": {
       "name": "tonxi",
-      "coins": 3028450,
+      "coins": 3028150,
       "luck": 1.25,
       "boosts": [
         {
@@ -10083,9 +10083,20 @@
         {
           "file": "butdesert.png",
           "type": "knife"
+        },
+        {
+          "file": "karambitdesert.png",
+          "type": "knife"
         }
       ],
       "history": [
+        {
+          "kind": "skin",
+          "file": "karambitdesert.png",
+          "chance": 0.9,
+          "caseType": "knife",
+          "at": "2026-12-25T10:31:34.967Z"
+        },
         {
           "kind": "coins",
           "amount": 200,
@@ -10110,19 +10121,13 @@
           "amount": 200,
           "caseType": "knife",
           "at": "2026-12-25T10:17:55.942Z"
-        },
-        {
-          "kind": "coins",
-          "amount": 200,
-          "caseType": "knife",
-          "at": "2026-12-25T10:17:48.385Z"
         }
       ],
       "lastBonus": 1794119550421,
-      "lastCaseAt": 1798193898728,
+      "lastCaseAt": 1798194694516,
       "lastBoosterAt": 1789887876267,
       "totalEarned": 25758850,
-      "totalOpened": 2874,
+      "totalOpened": 2875,
       "username": "DAL_PO_CbEBAM",
       "unknownUntil": 1787419880823,
       "memoryGame": {
@@ -10404,7 +10409,7 @@
       ],
       "dailyQuests": {
         "open_50_cases": {
-          "progress": 7,
+          "progress": 8,
           "claimed": false
         },
         "skin_thumb_fairy": {
