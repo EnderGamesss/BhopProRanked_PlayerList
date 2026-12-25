@@ -16102,16 +16102,27 @@
     },
     "6571461280": {
       "name": "།།།།vaociien།།།།",
-      "coins": 235400,
+      "coins": 235100,
       "luck": 1,
       "boosts": [],
       "inventory": [
         {
           "file": "skullspinner.png",
           "type": "spinner"
+        },
+        {
+          "file": "ironaquaspinner.png",
+          "type": "spinner"
         }
       ],
       "history": [
+        {
+          "kind": "skin",
+          "file": "ironaquaspinner.png",
+          "chance": 1,
+          "caseType": "spinner",
+          "at": "2026-12-25T07:21:37.209Z"
+        },
         {
           "kind": "coins",
           "amount": 750,
@@ -16135,20 +16146,13 @@
           "amount": 500,
           "caseType": "spinner",
           "at": "2026-12-25T07:21:12.731Z"
-        },
-        {
-          "kind": "skin",
-          "file": "skullspinner.png",
-          "chance": 0.4,
-          "caseType": "spinner",
-          "at": "2026-12-25T07:21:04.570Z"
         }
       ],
       "lastBonus": 1798182685898,
-      "lastCaseAt": 1798183290575,
+      "lastCaseAt": 1798183296989,
       "lastBoosterAt": 1798182221792,
       "totalEarned": 248500,
-      "totalOpened": 49,
+      "totalOpened": 50,
       "unknownUntil": 0,
       "memoryGame": {
         "board": [
