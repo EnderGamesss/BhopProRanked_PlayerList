@@ -16390,10 +16390,13 @@
       },
       "achievements": [],
       "username": "ciien451",
-      "boosterInventory": [
-        "lucky_hour"
-      ],
-      "activeBooster": null,
+      "boosterInventory": [],
+      "activeBooster": {
+        "id": "lucky_hour",
+        "until": 1798186345243,
+        "multiplier": 1.25,
+        "targetType": null
+      },
       "hotStreak": {
         "count": 0,
         "lastOpen": 0
