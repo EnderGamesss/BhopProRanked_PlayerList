@@ -16068,11 +16068,17 @@
     },
     "6571461280": {
       "name": "།།།།vaociien།།།།",
-      "coins": 1028650,
+      "coins": 1028500,
       "luck": 1,
       "boosts": [],
       "inventory": [],
       "history": [
+        {
+          "kind": "coins",
+          "amount": 150,
+          "caseType": "spinner",
+          "at": "2026-12-29T09:58:42.253Z"
+        },
         {
           "kind": "coins",
           "amount": 100,
@@ -16096,19 +16102,13 @@
           "amount": 100,
           "caseType": "spinner",
           "at": "2026-12-25T11:02:51.292Z"
-        },
-        {
-          "kind": "coins",
-          "amount": 150,
-          "caseType": "spinner",
-          "at": "2026-12-25T11:02:44.301Z"
         }
       ],
       "lastBonus": 1798182685898,
-      "lastCaseAt": 1798196590788,
+      "lastCaseAt": 1798538321932,
       "lastBoosterAt": 1798182221792,
-      "totalEarned": 1078350,
-      "totalOpened": 171,
+      "totalEarned": 1078500,
+      "totalOpened": 172,
       "unknownUntil": 0,
       "memoryGame": {
         "board": [
@@ -16360,23 +16360,23 @@
         "lastOpen": 0
       },
       "dailyStreak": 1,
-      "dailyQuestDate": "2026-12-25",
+      "dailyQuestDate": "2026-12-29",
       "dailyQuestVersion": 2,
       "dailyQuestIds": [
         "open_5_cases",
-        "skin_camo_spinner",
-        "skin_butterfly"
+        "skin_butterfly",
+        "skin_m9_desert"
       ],
       "dailyQuests": {
         "open_5_cases": {
-          "progress": 5,
-          "claimed": true
-        },
-        "skin_camo_spinner": {
-          "progress": 0,
+          "progress": 1,
           "claimed": false
         },
         "skin_butterfly": {
+          "progress": 0,
+          "claimed": false
+        },
+        "skin_m9_desert": {
           "progress": 0,
           "claimed": false
         }
